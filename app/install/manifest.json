@@ -1,0 +1,16 @@
+{
+    "name": "com.metin.bakidbridge",
+    "title": "BankID Bridge",
+    "description": "Bridges bankid:// links from Morph Browser to the BankID app running inside Waydroid.",
+    "version": "1.0.1",
+    "framework": "ubuntu-sdk-20.04",
+    "architecture": "all",
+    "maintainer": "Metin metindelen0@gmail.com>",
+    "hooks": {
+        "bankidbridge": {
+            "apparmor": "bankidbridge.apparmor",
+            "desktop": "bankidbridge.desktop",
+            "urls": "bankidbridge.url-handler"
+        }
+    }
+}

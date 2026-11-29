@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=BankID Bridge
+Comment=Bridges bankid:// links to the BankID app running in Waydroid
+Exec=bridge.sh %u
+Icon=bankidbridge.svg
+Terminal=false
+Type=Application
+X-Ubuntu-Touch=true
